@@ -8,8 +8,8 @@ double CClusterizer::Alpha  = -0.15;       // GeV
 double CClusterizer::Beta   =  0.05;       // GeV
 double CClusterizer::Gamma  =  1.5;
 double CClusterizer::HyPot  =  1.;
-double CClusterizer::Yuk0   = 0.0;         // GeV
-double CClusterizer::GamYuk = 1.4;         // fm
+double CClusterizer::Yuk0   =  0.0;        // GeV
+double CClusterizer::GamYuk =  1.4;        // fm
 
 // Skyrme part for computeClusterPotentialEnergy
 bool CClusterizer::ComputeSkyrme  = true;
