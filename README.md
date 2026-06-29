@@ -8,8 +8,8 @@
 
 ## Common Clusterization Library (CCL)
 
-Results on arXiv: [https://arxiv.org/abs/2512.02084](https://arxiv.org/abs/2512.02084).  
-The used CCL version: [v1.0.0](https://github.com/vkireyeu/ccl/releases/tag/v1.0.0).    
+Publication: [Computer Physics Communications Volume 327, 110278, 2026](https://doi.org/10.1016/j.cpc.2026.110278)  
+Results on arXiv: [https://arxiv.org/abs/2512.02084](https://arxiv.org/abs/2512.02084)  
 
 CCL contains:
 - MST procedure: pure distance-based with optional inclusion of the momentum space.
