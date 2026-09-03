@@ -545,6 +545,7 @@ std::vector<CCParticle> CClusterizer::makeSA2(const std::vector<CCParticle>& inp
     // Classical SA
     int sa_level = 0;
     while (T > Tmin) {                                // While current "temperature" is higher than minimal
+        if (activeClusters.size() < 2) break; // infinite loop fix when only one cluster found after makeSA()
         int steps = 0;
         // Number of tries/steps per temperature level:
         switch (sa_StepsMode) {
