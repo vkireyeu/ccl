@@ -51,15 +51,17 @@ void CCParticle::LorentzBoost(double bx, double by, double bz) {
     const double z  = getZ();
     const double t  = getTime();
 
+    const double boostFactor = gamma * gamma / (gamma + 1.0);
+
     // Boost momentum and energy
-    double bpfactor  = (gamma - 1.0) / bs*(bx*px + by*py + bz*pz);
+    double bpfactor  = boostFactor*(bx*px + by*py + bz*pz);
     const double newPx = px + bpfactor*bx - gamma*bx*e;
     const double newPy = py + bpfactor*by - gamma*by*e;
     const double newPz = pz + bpfactor*bz - gamma*bz*e;
 
     // Boost position and time
     double bdotx = bx*x + by*y + bz*z;
-    double btfactor  = (gamma - 1.0) / bs*bdotx;
+    double btfactor  = boostFactor*bdotx;
     const double newX = x + btfactor*bx - gamma*bx*t;
     const double newY = y + btfactor*by - gamma*by*t;
     const double newZ = z + btfactor*bz - gamma*bz*t;
